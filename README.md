@@ -9,7 +9,8 @@ Personal tech blog by **nalbam** - Agent Platform Engineer / AWS AI Hero
 
 ## About
 
-- Agent Platform Engineer
+- Agent Platform Engineer at [Clush](https://www.clush.ai/)
+- Independent developer of VibeMon, romty, and Toast at [OpsPresso](https://opspresso.com)
 - AWS AI Hero
 - Background in backend development and DevOps/SRE
 - AWS DeepRacer Championship 2019, 2020 Finalist

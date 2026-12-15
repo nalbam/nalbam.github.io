@@ -2,7 +2,7 @@
 layout: page
 permalink: /about/
 title: About
-description: "유정열(nalbam) - Agent Platform Engineer / AWS AI Hero. 백엔드 개발과 DevOps/SRE 경험을 바탕으로 AI 에이전트의 개발과 운영을 지원하는 플랫폼을 만듭니다."
+description: "유정열(nalbam) - Agent Platform Engineer / AWS AI Hero. 클러쉬에서 AgentOps를 개발하고, 개인 프로젝트인 OpsPresso에서 개발자 도구를 만듭니다."
 feature-img: "assets/images/pexels/mgm_grand_arena.jpg"
 tags: [Page]
 ---
@@ -11,13 +11,15 @@ tags: [Page]
 
 **Agent Platform Engineer / AWS AI Hero**
 
-백엔드 개발과 DevOps/SRE 경험을 바탕으로 AI 에이전트의 개발과 운영을 지원하는 플랫폼을 만듭니다.
+[클러쉬](https://www.clush.ai/)에서 AI 에이전트 플랫폼 **AgentOps**를 개발하고 운영합니다. 에이전트가 요청에 맞는 모델을 사용하고, 필요한 지식을 검색하고, 격리된 환경에서 코드를 작성해 배포하는 과정을 다룹니다.
 
-### 만드는 것
+### 개인 프로젝트
 
-- [Agent Studio](https://studio.agrt.dev): AI 에이전트 실행, MCP 도구 연동, 평가와 운영을 위한 플랫폼
-- [VibeMon](https://vibemon.io): AI 코딩 에이전트의 작업 상태를 보여주는 모니터링 도구
-- [romty](https://romty.dev): 화면을 닫아도 셸 세션을 유지하는 터미널 워크스페이스
+[OpsPresso](https://opspresso.com)에서 개발자의 일상적인 작업을 돕는 도구를 만듭니다.
+
+- [VibeMon](https://vibemon.io)으로 코딩 에이전트의 작업 상태와 사용량, 서버 지표를 한눈에 확인할 수 있습니다.
+- [romty](https://romty.dev)는 SSH 연결이 끊겨도 셸과 코딩 에이전트를 계속 실행합니다.
+- [Toast](https://toastapp.dev)는 단축키로 앱과 파일을 열고 스크립트를 실행하는 macOS·Windows용 런처입니다.
 
 ### 경험과 커뮤니티
 
